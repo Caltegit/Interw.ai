@@ -24,6 +24,7 @@ export type Database = {
           subject: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -57,15 +58,16 @@ export type Database = {
           content: string
           created_at: string
           id: string
-          parts: Json
+          parts: NonNullable<Json>
           role: string
           thread_id: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           created_at?: string
           id?: string
-          parts?: Json
+          parts?: NonNullable<Json>
           role: string
           thread_id: string
         }
@@ -73,7 +75,7 @@ export type Database = {
           content?: string
           created_at?: string
           id?: string
-          parts?: Json
+          parts?: NonNullable<Json>
           role?: string
           thread_id?: string
         }
@@ -98,6 +100,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -156,6 +159,7 @@ export type Database = {
           scoring_scale: Database["public"]["Enums"]["scoring_scale_type"]
           weight: number
         }
+        ComputedFields: never
         Insert: {
           anchors?: Json | null
           applies_to?: Database["public"]["Enums"]["criteria_scope"]
@@ -202,6 +206,7 @@ export type Database = {
           session_id: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           candidate_email?: string | null
           details?: Json | null
@@ -231,6 +236,7 @@ export type Database = {
           updated_at: string
           window_minutes: number
         }
+        ComputedFields: never
         Insert: {
           cooldown_hours?: number
           enabled?: boolean
@@ -259,6 +265,7 @@ export type Database = {
           triggered_at: string
           window_minutes: number
         }
+        ComputedFields: never
         Insert: {
           details?: Json | null
           failure_count: number
@@ -290,6 +297,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -322,6 +330,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -354,6 +363,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled?: boolean
@@ -394,6 +404,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -423,6 +434,7 @@ export type Database = {
           scoring_scale: Database["public"]["Enums"]["scoring_scale_type"]
           weight: number
         }
+        ComputedFields: never
         Insert: {
           anchors?: Json | null
           applies_to?: Database["public"]["Enums"]["criteria_scope"]
@@ -470,6 +482,7 @@ export type Database = {
           status: number | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           action?: string | null
           created_at?: string
@@ -506,6 +519,7 @@ export type Database = {
           read_by_recipient_at: string | null
           thread_id: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           author_role: string
@@ -545,6 +559,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -577,6 +592,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           intro_html?: string | null
@@ -610,6 +626,7 @@ export type Database = {
           template_id: string
           weight: number
         }
+        ComputedFields: never
         Insert: {
           anchors?: Json | null
           applies_to?: Database["public"]["Enums"]["criteria_scope"]
@@ -666,6 +683,7 @@ export type Database = {
           type: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           audio_url?: string | null
           avatar_image_url?: string | null
@@ -735,7 +753,7 @@ export type Database = {
           avatar_image_url: string | null
           candidate_email_body: string | null
           candidate_email_subject: string | null
-          candidate_fields: Json
+          candidate_fields: NonNullable<Json>
           category: string | null
           clone_to_new_orgs: boolean
           completion_message: string | null
@@ -762,6 +780,7 @@ export type Database = {
           tts_voice_gender: string
           tts_voice_id: string | null
         }
+        ComputedFields: never
         Insert: {
           ai_intro_custom_text?: string | null
           ai_intro_enabled?: boolean
@@ -778,7 +797,7 @@ export type Database = {
           avatar_image_url?: string | null
           candidate_email_body?: string | null
           candidate_email_subject?: string | null
-          candidate_fields?: Json
+          candidate_fields?: NonNullable<Json>
           category?: string | null
           clone_to_new_orgs?: boolean
           completion_message?: string | null
@@ -821,7 +840,7 @@ export type Database = {
           avatar_image_url?: string | null
           candidate_email_body?: string | null
           candidate_email_subject?: string | null
-          candidate_fields?: Json
+          candidate_fields?: NonNullable<Json>
           category?: string | null
           clone_to_new_orgs?: boolean
           completion_message?: string | null
@@ -872,6 +891,7 @@ export type Database = {
           type: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           audio_url?: string | null
           created_at?: string
@@ -913,6 +933,7 @@ export type Database = {
           session_id: string
           storage_path: string
         }
+        ComputedFields: never
         Insert: {
           actor_type: string
           created_at?: string
@@ -959,7 +980,7 @@ export type Database = {
           browser: string | null
           browser_version: string | null
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           device_type: string | null
           event: string
           id: string
@@ -967,11 +988,12 @@ export type Database = {
           session_id: string
           user_agent: string
         }
+        ComputedFields: never
         Insert: {
           browser?: string | null
           browser_version?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           device_type?: string | null
           event: string
           id?: string
@@ -983,7 +1005,7 @@ export type Database = {
           browser?: string | null
           browser_version?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           device_type?: string | null
           event?: string
           id?: string
@@ -1019,6 +1041,7 @@ export type Database = {
           status: Database["public"]["Enums"]["invitation_status"]
           token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -1056,6 +1079,7 @@ export type Database = {
           organization_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1092,6 +1116,7 @@ export type Database = {
           session_credits_unlimited: boolean
           slug: string
         }
+        ComputedFields: never
         Insert: {
           client_notes?: string | null
           created_at?: string
@@ -1133,6 +1158,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           code_hash: string
@@ -1172,6 +1198,7 @@ export type Database = {
           organization_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cloned_voice_consent_at?: string | null
           cloned_voice_created_at?: string | null
@@ -1215,6 +1242,7 @@ export type Database = {
           viewed_at: string
           visitor_hash: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           project_id: string
@@ -1235,7 +1263,7 @@ export type Database = {
       }
       project_public_pages: {
         Row: {
-          content: Json
+          content: NonNullable<Json>
           cover_image_url: string | null
           created_at: string
           enabled: boolean
@@ -1247,8 +1275,9 @@ export type Database = {
           slug_public: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          content?: Json
+          content?: NonNullable<Json>
           cover_image_url?: string | null
           created_at?: string
           enabled?: boolean
@@ -1261,7 +1290,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
-          content?: Json
+          content?: NonNullable<Json>
           cover_image_url?: string | null
           created_at?: string
           enabled?: boolean
@@ -1292,7 +1321,7 @@ export type Database = {
           avatar_image_url: string | null
           candidate_email_body: string | null
           candidate_email_subject: string | null
-          candidate_fields: Json
+          candidate_fields: NonNullable<Json>
           completion_message: string | null
           created_at: string
           created_by: string
@@ -1321,6 +1350,7 @@ export type Database = {
           tts_voice_id: string | null
           visible_to_user_ids: string[]
         }
+        ComputedFields: never
         Insert: {
           ai_intro_custom_text?: string | null
           ai_intro_enabled?: boolean
@@ -1337,7 +1367,7 @@ export type Database = {
           avatar_image_url?: string | null
           candidate_email_body?: string | null
           candidate_email_subject?: string | null
-          candidate_fields?: Json
+          candidate_fields?: NonNullable<Json>
           completion_message?: string | null
           created_at?: string
           created_by: string
@@ -1382,7 +1412,7 @@ export type Database = {
           avatar_image_url?: string | null
           candidate_email_body?: string | null
           candidate_email_subject?: string | null
-          candidate_fields?: Json
+          candidate_fields?: NonNullable<Json>
           completion_message?: string | null
           created_at?: string
           created_by?: string
@@ -1440,6 +1470,7 @@ export type Database = {
           type: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           audio_url?: string | null
           avatar_image_url?: string | null
@@ -1509,6 +1540,7 @@ export type Database = {
           type: Database["public"]["Enums"]["question_type"]
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           archived_at?: string | null
           audio_url?: string | null
@@ -1579,6 +1611,7 @@ export type Database = {
           status: Database["public"]["Enums"]["report_job_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           completed_at?: string | null
@@ -1645,6 +1678,7 @@ export type Database = {
           viewed_at: string | null
           viewer_secret: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -1695,7 +1729,7 @@ export type Database = {
           flagged_moments: Json | null
           followup_questions: Json | null
           generated_at: string
-          highlight_clips: Json
+          highlight_clips: NonNullable<Json>
           highlights: Json | null
           id: string
           interw_profiles: Json | null
@@ -1715,10 +1749,11 @@ export type Database = {
           reviewed_by: string | null
           session_id: string
           soft_skills: Json | null
-          stats: Json
+          stats: NonNullable<Json>
           strengths: string[] | null
           timeline: Json | null
         }
+        ComputedFields: never
         Insert: {
           areas_for_improvement?: string[] | null
           audio_health?: Json | null
@@ -1729,7 +1764,7 @@ export type Database = {
           flagged_moments?: Json | null
           followup_questions?: Json | null
           generated_at?: string
-          highlight_clips?: Json
+          highlight_clips?: NonNullable<Json>
           highlights?: Json | null
           id?: string
           interw_profiles?: Json | null
@@ -1749,7 +1784,7 @@ export type Database = {
           reviewed_by?: string | null
           session_id: string
           soft_skills?: Json | null
-          stats?: Json
+          stats?: NonNullable<Json>
           strengths?: string[] | null
           timeline?: Json | null
         }
@@ -1763,7 +1798,7 @@ export type Database = {
           flagged_moments?: Json | null
           followup_questions?: Json | null
           generated_at?: string
-          highlight_clips?: Json
+          highlight_clips?: NonNullable<Json>
           highlights?: Json | null
           id?: string
           interw_profiles?: Json | null
@@ -1783,7 +1818,7 @@ export type Database = {
           reviewed_by?: string | null
           session_id?: string
           soft_skills?: Json | null
-          stats?: Json
+          stats?: NonNullable<Json>
           strengths?: string[] | null
           timeline?: Json | null
         }
@@ -1828,6 +1863,7 @@ export type Database = {
           viewport_w: number | null
           webview_host: string | null
         }
+        ComputedFields: never
         Insert: {
           block_reason?: string | null
           browser?: string | null
@@ -1896,6 +1932,7 @@ export type Database = {
           video_duration_seconds: number | null
           video_segment_url: string | null
         }
+        ComputedFields: never
         Insert: {
           audio_quality?: Json | null
           audio_segment_url?: string | null
@@ -1975,6 +2012,7 @@ export type Database = {
           resent_by: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           candidate_email: string
           candidate_name: string
@@ -2085,6 +2123,7 @@ export type Database = {
           video_recording_url: string | null
           video_viewed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           abandon_reminder_sent_at?: string | null
           assigned_to?: string | null
@@ -2185,6 +2224,7 @@ export type Database = {
           used_at: string | null
           used_ip: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -2217,6 +2257,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -2244,6 +2285,7 @@ export type Database = {
           session_id: string
           word_count: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           duration_seconds?: number
@@ -2288,6 +2330,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           organization_id?: string | null
@@ -2327,6 +2370,7 @@ export type Database = {
           started_at: string | null
           status: Database["public"]["Enums"]["session_status"] | null
         }
+        ComputedFields: never
         Relationships: [
           {
             foreignKeyName: "sessions_project_id_fkey"
@@ -2438,6 +2482,10 @@ export type Database = {
         Returns: string
       }
       candidate_list_messages: { Args: { _token: string }; Returns: Json }
+      candidate_media_session_open: {
+        Args: { _session_id: string }
+        Returns: boolean
+      }
       candidate_reset_messages: { Args: { _token: string }; Returns: undefined }
       candidate_session_id: { Args: { _token: string }; Returns: string }
       candidate_session_public_info: { Args: { _token: string }; Returns: Json }
@@ -2475,7 +2523,7 @@ export type Database = {
       }
       create_own_organization: { Args: { _name: string }; Returns: string }
       dashboard_recent_projects: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           id: string
@@ -2548,7 +2596,7 @@ export type Database = {
         Returns: undefined
       }
       my_pending_invitation: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           expired: boolean
           organization_name: string
@@ -2567,7 +2615,10 @@ export type Database = {
         }
         Returns: Json
       }
-      requeue_stuck_report_jobs: { Args: never; Returns: number }
+      requeue_stuck_report_jobs: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       seed_default_criteria_templates: {
         Args: { _created_by: string; _org_id: string }
         Returns: undefined
