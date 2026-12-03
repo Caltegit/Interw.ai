@@ -1,14 +1,31 @@
 {
   "title": "Pricing",
-  "onQuote": "Custom",
-  "custom": {
-    "title": "Custom",
-    "subtitle": "We adapt to your needs",
-    "cta": "Book a demo"
-  },
+  "trial": "Try Pro and Business for 15 days, no credit card.",
+  "perMonth": "excl. VAT per month",
+  "yearly": "or €{{price}} excl. VAT per month billed yearly",
   "plans": {
+    "free": {
+      "name": "Free",
+      "price": "€0",
+      "features": ["10 interviews a month", "1 user", "No credit card"],
+      "cta": "Start for free"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "€149",
+      "features": ["Unlimited interviews", "Up to 3 users"],
+      "cta": "Try for 15 days"
+    },
+    "business": {
+      "name": "Business",
+      "price": "€399",
+      "features": ["Unlimited users", "ATS connection"],
+      "cta": "Try for 15 days"
+    },
     "enterprise": {
       "name": "Enterprise",
+      "price": "On quote",
+      "features": ["SSO", "Custom DPA and API"],
       "cta": "Talk to the team"
     }
   }

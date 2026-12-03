@@ -1,4 +1,4 @@
-import { V2_LOGIN_URL } from "@/lib/migration";
+import { V2_GUIDES_URL, V2_LOGIN_URL, V2_REGISTER_URL } from "@/lib/migration";
 import { useEffect, useRef, useState } from "react";
 import { Link, Navigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -98,6 +98,13 @@ const SECTION_KEYS = [
 
 
 
+const PLANS = [
+  { key: "free", yearly: null, href: V2_REGISTER_URL },
+  { key: "pro", yearly: "124", href: V2_REGISTER_URL },
+  { key: "business", yearly: "332", href: V2_REGISTER_URL },
+  { key: "enterprise", yearly: null, href: CAL_LINK },
+] as const;
+
 const FAQ_KEYS = ["decision", "hosting", "interview", "quota", "trial", "billing"] as const;
 
 
@@ -105,6 +112,7 @@ export default function Landing() {
   const { t } = useTranslation("landing");
   
   const { t: tf } = useTranslation("faq");
+  const { t: tp } = useTranslation("pricing");
   const { user, loading } = useAuth();
   const [scrolled, setScrolled] = useState(false);
 
@@ -152,7 +160,7 @@ export default function Landing() {
               {t("nav.demo")}
             </a>
             <a
-              href={V2_LOGIN_URL}
+              href={V2_REGISTER_URL}
               className="bg-foreground text-background inline-flex h-9 items-center rounded-lg px-3 sm:px-3.5 font-medium transition-opacity hover:opacity-90"
             >
               {t("hero.createAccount")}
@@ -171,7 +179,7 @@ export default function Landing() {
         </p>
         <div className="landing-fade-up landing-delay-2 mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center">
           <a
-            href={V2_LOGIN_URL}
+            href={V2_REGISTER_URL}
             className="bg-foreground text-background inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg px-6 text-sm font-medium transition-opacity hover:opacity-90 sm:w-auto"
           >
             {t("hero.createAccount")} <ArrowRight className="h-4 w-4" />
@@ -271,8 +279,53 @@ export default function Landing() {
       </section>
 
 
+      {/* ============ TARIFS ============ */}
+      <section id="pricing" className="border-border border-t scroll-mt-20">
+        <div className="mx-auto max-w-5xl px-5 sm:px-6 py-16 md:py-24">
+          <h2 className={`text-center ${H2}`}>{tp("title")}</h2>
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {PLANS.map((plan) => {
+              const features = tp(`plans.${plan.key}.features`, { returnObjects: true }) as string[];
+              const paid = plan.yearly !== null;
+              return (
+                <div key={plan.key} className="border-border flex flex-col rounded-xl border p-6">
+                  <h3 className="text-foreground text-lg font-semibold">{tp(`plans.${plan.key}.name`)}</h3>
+                  <p className="text-foreground mt-4 text-[32px] leading-none font-semibold tracking-tight">
+                    {tp(`plans.${plan.key}.price`)}
+                  </p>
+                  <p className="text-muted-foreground mt-2 min-h-[40px] text-[13px] leading-snug">
+                    {paid && (
+                      <>
+                        {tp("perMonth")}
+                        <br />
+                        {tp("yearly", { price: plan.yearly })}
+                      </>
+                    )}
+                  </p>
+                  <ul className="text-foreground/80 mt-5 flex-1 space-y-2 text-[15px]">
+                    {features.map((f) => (
+                      <li key={f}>{f}</li>
+                    ))}
+                  </ul>
+                  <a
+                    href={plan.href}
+                    {...(plan.key === "enterprise" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className={`mt-6 inline-flex h-10 items-center justify-center rounded-lg px-4 text-sm font-medium transition-opacity hover:opacity-90 ${
+                      plan.key === "pro" ? "bg-foreground text-background" : "border-foreground text-foreground border"
+                    }`}
+                  >
+                    {tp(`plans.${plan.key}.cta`)}
+                  </a>
+                </div>
+              );
+            })}
+          </div>
+          <p className="text-muted-foreground mt-6 text-center text-[15px]">{tp("trial")}</p>
+        </div>
+      </section>
+
       {/* ============ FAQ ============ */}
-      <section className="border-border border-t">
+      <section id="faq" className="border-border border-t scroll-mt-20">
         <div className="mx-auto max-w-3xl px-5 sm:px-6 py-16 md:py-24">
           <div className="mb-12 md:mb-16 text-center">
             <h2 className={H2}>{tf("title")}</h2>
@@ -300,7 +353,7 @@ export default function Landing() {
           <h2 className={H2}>{t("closing.title")}</h2>
           <div className="mt-9 flex flex-col items-center">
             <a
-              href={V2_LOGIN_URL}
+              href={V2_REGISTER_URL}
               className="bg-foreground text-background inline-flex h-11 items-center gap-2 rounded-lg px-6 text-sm font-medium transition-opacity hover:opacity-90"
             >
               {t("hero.createAccount")} <ArrowRight className="h-4 w-4" />
@@ -326,6 +379,9 @@ export default function Landing() {
             <div className="flex items-center gap-5">
               <a href={CAL_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">
                 {t("footer.demo")}
+              </a>
+              <a href={V2_GUIDES_URL} className="hover:text-foreground transition-colors">
+                {t("footer.guides")}
               </a>
               <Link to="/legal" className="hover:text-foreground transition-colors">
                 {t("footer.legal")}

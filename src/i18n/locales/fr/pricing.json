@@ -1,14 +1,31 @@
 {
   "title": "Nos tarifs",
-  "onQuote": "Sur devis",
-  "custom": {
-    "title": "Sur devis",
-    "subtitle": "On s'adapte à vos besoins",
-    "cta": "Parler à l'équipe"
-  },
+  "trial": "Essai de Pro et Business 15 jours sans carte bancaire.",
+  "perMonth": "HT par mois",
+  "yearly": "ou {{price}} € HT par mois en annuel",
   "plans": {
+    "free": {
+      "name": "Free",
+      "price": "0 €",
+      "features": ["10 entretiens par mois", "1 utilisateur", "Sans carte bancaire"],
+      "cta": "Commencer gratuitement"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "149 €",
+      "features": ["Entretiens illimités", "Jusqu'à 3 utilisateurs"],
+      "cta": "Essayer 15 jours"
+    },
+    "business": {
+      "name": "Business",
+      "price": "399 €",
+      "features": ["Utilisateurs illimités", "Connexion à l'ATS"],
+      "cta": "Essayer 15 jours"
+    },
     "enterprise": {
-      "name": "Entreprise",
+      "name": "Enterprise",
+      "price": "Sur devis",
+      "features": ["SSO", "DPA et API sur mesure"],
       "cta": "Parler à l'équipe"
     }
   }

@@ -1,21 +1,20 @@
 # Interw
 
-> Interw est une plateforme d'entretiens vidéo menés par une IA pour le recrutement. Une API d'export en lecture seule donne accès aux postes, questions, critères, entretiens, transcriptions, rapports et vidéos.
+> Interw (interw.com) is a one-way video interview platform. Recruiters film their questions once and share one link; candidates answer on video when it suits them. AI transcribes each answer and scores it against the criteria the recruiter set for the role, quoting the candidate's own words behind every score. Interw never recommends hiring or rejecting anyone: a person decides.
 
-## API
+## Plans (excluding VAT)
+- Free: 10 interviews a month, 1 user, no credit card
+- Pro: €149 a month (€124 a month billed yearly), unlimited interviews, up to 3 users
+- Business: €399 a month (€332 a month billed yearly), unlimited users, ATS connection
+- Enterprise: on quote (SSO, custom DPA and API, custom integrations)
 
-- [API d'export (Markdown)](https://interw.ai/docs/export-api.md): référence complète — authentification par entête `x-api-key`, actions `stats`, `postes`, `sessions`, `session`, `orgs`, `members`, `users`, pagination, erreurs, exemple Convex.
+## Data
+Stored in the European Union: the database in Ireland, videos and backups in France. Transcription and scoring run on models from Mistral AI, a European provider.
 
-## Résumé rapide
+## Key pages
+- Sign up and pricing: https://app.interw.com/
+- How Interw scores a video interview: https://app.interw.com/guides/how-interw-scores-candidates
+- Guides: https://app.interw.com/guides
 
-- Adresse : `https://qxszgsxdktnwqabsdfvw.supabase.co/functions/v1/export-api`
-- `GET ?action=stats` — chiffres globaux
-- `GET ?action=postes[&project_id=&organization_id=&limit=&offset=]` — postes avec `questions` et `evaluation_criteria` (trier les questions par `order_index`)
-- `GET ?action=sessions[&status=&since=&project_id=&organization_id=&limit=&offset=]` — entretiens + synthèse du rapport
-- `GET ?action=session&id=<uuid>` — échanges triés, rapport, transcription, liens vidéo et CV signés valables 6 h
-- `GET ?action=orgs` — organisations
-- `GET ?action=members[&organization_id=]` — membres et invitations en attente
-- `GET ?action=users&ids=<uuid,…>` — nom et e-mail (100 max)
-- Entête obligatoire : `x-api-key: $INTERW_API_KEY`
-- `limit` maximum 500 ; boucler sur `offset` jusqu'à recevoir moins de `limit` éléments
-- [Guide de migration V1 vers V2](https://interw.com/docs/migration-v2.md) : ordre d'import, volumes, conversion vidéo, comptes, liens candidats.
+## Contact
+hello@interw.com

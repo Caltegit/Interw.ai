@@ -15,16 +15,16 @@
       "a": "Un candidat qui va au bout de sa session et dont le rapport est généré. Les invitations envoyées, les sessions abandonnées et vos propres tests ne comptent jamais. Vous pouvez partager votre lien aussi largement que vous voulez."
     },
     "quota": {
-      "q": "Que se passe-t-il quand je dépasse mon forfait ?",
-      "a": "Rien pour vos candidats : ils ne sont jamais bloqués. Sur Plus et Pro, chaque entretien au-delà du forfait est facturé 4 € et 3 €. Sur À la carte, il n'y a pas de forfait : chaque entretien est à 5 €."
+      "q": "Combien d'entretiens sont inclus ?",
+      "a": "Le plan Free comprend 10 entretiens par mois. Les plans Pro et Business incluent des entretiens illimités."
     },
     "trial": {
-      "q": "Comment fonctionnent les 10 entretiens offerts ?",
-      "a": "Les 10 premiers entretiens analysés sont gratuits, sans carte bancaire, quel que soit le forfait choisi. Au-delà, vous passez automatiquement au tarif de votre plan. Vous pouvez ajouter un moyen de paiement à tout moment."
+      "q": "Comment fonctionne l'essai ?",
+      "a": "Pro et Business s'essaient 15 jours, sans carte bancaire. Le plan Free reste gratuit : 10 entretiens par mois, 1 utilisateur."
     },
     "billing": {
       "q": "Mensuel ou annuel ?",
-      "a": "Le mensuel est sans engagement : vous montez ou descendez de plan quand vous voulez. L'annuel affiche le prix mensuel réduit : Plus à 169 €/mois et Pro à 329 €/mois, facturés une fois par an."
+      "a": "Pro : 149 € HT par mois, ou 124 € HT par mois en annuel. Business : 399 € HT par mois, ou 332 € HT par mois en annuel."
     }
   }
 }

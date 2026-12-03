@@ -7,16 +7,16 @@
     <link rel="alternate icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="canonical" href="https://interw.com/" />
-    <title>Interw — Évaluez les candidats, pas leur CV.</title>
-    <meta name="description" content="Vous posez vos questions face caméra. Chaque candidat y répond quand il veut. Interw évalue chaque entretien sur vos critères et fait remonter les profils à voir en premier." />
+    <title>Interw · Entretiens vidéo différés notés sur vos critères</title>
+    <meta name="description" content="Filmez vos questions une fois, chaque candidat répond en vidéo quand il veut. Interw note chaque entretien sur vos critères, citations à l'appui." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://interw.com/" />
     <meta property="og:site_name" content="Interw" />
-    <meta property="og:title" content="Interw — Évaluez les candidats, pas leur CV." />
-    <meta property="og:description" content="Vous posez vos questions face caméra. Chaque candidat y répond quand il veut. Interw évalue chaque entretien sur vos critères et fait remonter les profils à voir en premier." />
+    <meta property="og:title" content="Interw · Entretiens vidéo différés notés sur vos critères" />
+    <meta property="og:description" content="Filmez vos questions une fois, chaque candidat répond en vidéo quand il veut. Interw note chaque entretien sur vos critères, citations à l'appui." />
     <meta property="og:image" content="https://interw.com/og-cover.jpg?v=2" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -24,10 +24,20 @@
     <meta property="og:locale" content="fr_FR" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Interw — Évaluez les candidats, pas leur CV." />
-    <meta name="twitter:description" content="Vous posez vos questions face caméra. Chaque candidat y répond quand il veut. Interw évalue chaque entretien sur vos critères et fait remonter les profils à voir en premier." />
+    <meta name="twitter:title" content="Interw · Entretiens vidéo différés notés sur vos critères" />
+    <meta name="twitter:description" content="Filmez vos questions une fois, chaque candidat répond en vidéo quand il veut. Interw note chaque entretien sur vos critères, citations à l'appui." />
     <meta name="twitter:image" content="https://interw.com/og-cover.jpg?v=2" />
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Interw",
+      "url": "https://interw.com",
+      "email": "hello@interw.com",
+      "sameAs": ["https://www.linkedin.com/company/interw"]
+    }
+    </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -35,26 +45,45 @@
       "name": "Interw",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "description": "Plateforme SaaS de sessions vidéo IA pour automatiser la présélection des candidats.",
-      "url": "https://interw.com/",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "EUR",
-        "availability": "https://schema.org/InStock"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Interw",
-        "url": "https://interw.com/",
-        "email": "hello@interw.ai"
-      }
+      "url": "https://interw.com",
+      "offers": [
+        { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Pro", "price": "149", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Business", "price": "399", "priceCurrency": "EUR" }
+      ]
     }
     </script>
   </head>
 
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main id="static-home" style="max-width: 720px; margin: 0 auto; padding: 48px 24px; font-family: Inter, system-ui, sans-serif; line-height: 1.6; color: #111;">
+        <h1>Évaluez les candidats, pas leur CV</h1>
+        <p>Interw est une plateforme d'entretien vidéo différé. Le recruteur filme ses questions une fois et partage un lien ; chaque candidat y répond en vidéo quand il veut, où il veut.</p>
+        <p>L'IA transcrit chaque réponse et la note sur les critères du poste, en citant les mots du candidat à l'appui de chaque note. Une personne décide toujours qui rencontrer. Les données sont hébergées en Europe.</p>
+        <h2>Nos tarifs</h2>
+        <ul>
+          <li>Free : 0 €, 10 entretiens par mois, 1 utilisateur, sans carte bancaire.</li>
+          <li>Pro : 149 € HT par mois, ou 124 € HT par mois en annuel. Entretiens illimités, jusqu'à 3 utilisateurs.</li>
+          <li>Business : 399 € HT par mois, ou 332 € HT par mois en annuel. Utilisateurs illimités, connexion à l'ATS.</li>
+          <li>Enterprise : sur devis (SSO, DPA et API sur mesure).</li>
+        </ul>
+        <p>Essai de Pro et Business 15 jours sans carte bancaire. <a href="https://app.interw.com/register">Commencer gratuitement</a></p>
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="https://app.interw.com/guides">Guides</a></li>
+          <li><a href="https://app.interw.com/guides/how-interw-scores-candidates">Comment Interw note les candidats</a></li>
+          <li><a href="https://app.interw.com/guides/one-way-video-interview">L'entretien vidéo différé</a></li>
+        </ul>
+      </main>
+    </div>
+    <script>
+      // Ce texte est celui de la page d'accueil : on l'ôte sur les autres pages avant l'affichage.
+      if (location.pathname !== "/") {
+        var staticHome = document.getElementById("static-home");
+        if (staticHome) staticHome.remove();
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

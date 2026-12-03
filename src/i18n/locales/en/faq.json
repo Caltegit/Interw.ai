@@ -15,16 +15,16 @@
       "a": "A candidate who completes their session and whose report is generated. Invitations sent, abandoned sessions and your own tests never count. You can share your link as widely as you like."
     },
     "quota": {
-      "q": "What happens when I exceed my plan?",
-      "a": "Nothing for your candidates: they're never blocked. On Plus and Pro, every interview beyond your plan is billed €4 and €3. On Pay as you go there is no plan: every interview costs €5."
+      "q": "How many interviews are included?",
+      "a": "The Free plan includes 10 interviews a month. Pro and Business include unlimited interviews."
     },
     "trial": {
-      "q": "How do the 10 free interviews work?",
-      "a": "Your first 10 analyzed interviews are free, no credit card required, whichever plan you choose. After that, you automatically move to your plan's rate. You can add a payment method at any time."
+      "q": "How does the trial work?",
+      "a": "Try Pro and Business for 15 days, no credit card. The Free plan stays free: 10 interviews a month, 1 user."
     },
     "billing": {
       "q": "Monthly or annual?",
-      "a": "Monthly has no commitment: move up or down a plan whenever you want. Annual shows the reduced monthly price: Plus at €169/mo and Pro at €329/mo, billed once a year."
+      "a": "Pro: €149 excl. VAT per month, or €124 per month billed yearly. Business: €399 excl. VAT per month, or €332 per month billed yearly."
     }
   }
 }
