@@ -293,7 +293,7 @@ export default function Landing() {
                   <p className="text-foreground mt-4 text-[32px] leading-none font-semibold tracking-tight">
                     {tp(`plans.${plan.key}.price`)}
                   </p>
-                  <p className="text-muted-foreground mt-2 min-h-[40px] text-[13px] leading-snug">
+                  <p className="text-muted-foreground mt-2 min-h-[56px] text-[13px] leading-snug">
                     {paid && (
                       <>
                         {tp("perMonth")}
@@ -310,7 +310,7 @@ export default function Landing() {
                   <a
                     href={plan.href}
                     {...(plan.key === "enterprise" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className={`mt-6 inline-flex h-10 items-center justify-center rounded-lg px-4 text-sm font-medium transition-opacity hover:opacity-90 ${
+                    className={`mt-6 inline-flex h-10 items-center justify-center whitespace-nowrap rounded-lg px-2 text-sm font-medium transition-opacity hover:opacity-90 ${
                       plan.key === "pro" ? "bg-foreground text-background" : "border-foreground text-foreground border"
                     }`}
                   >
