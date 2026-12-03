@@ -30,7 +30,7 @@ export default function Legal() {
             <h2 className="text-lg font-semibold text-white">Éditeur du site</h2>
             <p className="mt-2">
               Interw — service en cours d'édition.<br />
-              Pour toute information : <a href="mailto:hello@interw.ai" className="underline">hello@interw.ai</a>
+              Pour toute information : <a href="mailto:hello@interw.com" className="underline">hello@interw.com</a>
             </p>
           </section>
           <section>
@@ -48,7 +48,7 @@ export default function Legal() {
           <section>
             <h2 className="text-lg font-semibold text-white">Contact</h2>
             <p className="mt-2">
-              Pour toute question relative aux présentes mentions, écrivez-nous à <a href="mailto:hello@interw.ai" className="underline">hello@interw.ai</a>.
+              Pour toute question relative aux présentes mentions, écrivez-nous à <a href="mailto:hello@interw.com" className="underline">hello@interw.com</a>.
             </p>
           </section>
         </div>

@@ -103,7 +103,7 @@ export function NewFeedbackDialog() {
       return;
     }
 
-    // Copie email vers hello@interw.ai (fire-and-forget)
+    // Copie email vers hello@interw.com (fire-and-forget)
     try {
       void supabase.functions.invoke("send-feedback-copy", {
         body: { threadId: thread.id, appUrl: PUBLIC_APP_URL },

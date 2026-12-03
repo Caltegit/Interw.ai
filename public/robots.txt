@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /session/
 Allow: /
 Disallow: /interview/
 Disallow: /invite/

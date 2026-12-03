@@ -61,7 +61,7 @@ export default function Privacy() {
           <section>
             <h2 className="text-lg font-semibold text-white">Vos droits</h2>
             <p className="mt-2">
-              Accès, rectification, effacement, portabilité, opposition : pour exercer vos droits, écrivez à <a href="mailto:hello@interw.ai" className="underline">hello@interw.ai</a>.
+              Accès, rectification, effacement, portabilité, opposition : pour exercer vos droits, écrivez à <a href="mailto:hello@interw.com" className="underline">hello@interw.com</a>.
             </p>
           </section>
         </div>

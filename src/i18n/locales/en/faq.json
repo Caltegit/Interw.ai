@@ -8,7 +8,7 @@
     },
     "hosting": {
       "q": "Where are candidate videos and data hosted?",
-      "a": "Videos are hosted on our servers in France, and we use an AI hosted in France."
+      "a": "Data is hosted in the European Union: the database in Ireland, videos and backups in France. Transcription and evaluation use models from Mistral AI, a European provider."
     },
     "interview": {
       "q": "What counts as an interview?",

@@ -5,7 +5,7 @@ Le site, l'application et les liens candidats passeront sur `interw.com`. L'anci
 
 ## Choix à acter avant de commencer
 1. **Adresse de l'application** : tout sur `interw.com` (site vitrine + application + parcours candidat), ou site vitrine sur `interw.com` et application sur `app.interw.com`. Le plan ci-dessous part sur **tout sur `interw.com`** (plus simple, aucun lien existant ne change de forme).
-2. **Adresses e-mail** : bascule de `notify.interw.ai` / `hello@interw.ai` / `contact@interw.ai` vers les équivalents en `.com`. Cela demande une nouvelle vérification du domaine d'envoi (DNS) avant bascule.
+2. **Adresses e-mail** : contact `hello@interw.com` ; bascule de `notify.interw.ai` / `contact@interw.ai` vers les équivalents en `.com`. Cela demande une nouvelle vérification du domaine d'envoi (DNS) avant bascule.
 
 ## Étapes
 

@@ -8,7 +8,7 @@
     },
     "hosting": {
       "q": "Où sont hébergées les vidéos et les données des candidats ?",
-      "a": "Les vidéos sont hébergées sur nos serveurs en France, et nous utilisons une IA hébergée en France."
+      "a": "Les données sont hébergées dans l'Union européenne : la base de données en Irlande, les vidéos et les sauvegardes en France. La transcription et l'évaluation utilisent les modèles de Mistral AI, un fournisseur européen."
     },
     "interview": {
       "q": "Qu'est-ce qui compte comme un entretien ?",

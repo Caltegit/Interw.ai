@@ -4,7 +4,7 @@ import { sendAppEmail } from '../_shared/transactional-email-templates/send-app-
 import { requireCallerOrInternal, SHARED_CORS } from '../_shared/auth-guard.ts'
 
 const CORS = { ...SHARED_CORS, 'Access-Control-Allow-Methods': 'POST, OPTIONS' }
-const TEAM_INBOX = 'hello@interw.ai'
+const TEAM_INBOX = 'hello@interw.com'
 
 function json(status: number, body: unknown) {
   return new Response(JSON.stringify(body), {
