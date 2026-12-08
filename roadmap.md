@@ -10,3 +10,6 @@
 - [x] Corriger la réponse sur l'hébergement en français et en anglais
 - [x] Vérifier les pages publiques et les anciennes adresses de documentation (HTTP 404 déjà confirmé sur interw.com)
 - [ ] Confirmer les réponses HTTP 404 des deux documentations après publication (attend la publication par l'utilisateur)
+
+# Redirection des anciens postes vers la V2
+- [x] Rediriger les 9 postes migrés (8 du document + Castalie « Première étape Castalie ») : lien public et lien personnel non démarré

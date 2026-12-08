@@ -6,3 +6,4 @@ Candidate-session video players keep the native browser controls untouched; seek
 
 - The static HTML inside `<div id="root">` in `index.html` mirrors the landing page (pitch, plans, guide links) and is removed by an inline script on every path other than `/`. Why: crawlers without JavaScript read real content, and candidate/app pages never flash it. Keep it, the landing pricing section, the JSON-LD offers and `public/llms.txt` in sync when plans change.
 - `public/` holds no API or migration documentation. Why: public files are crawlable.
+- Candidates of posts migrated to V2 are redirected by `MigratedProjectGate` (wrapping the candidate landing, device-test and start routes) using the single map in `src/lib/migratedProjects.ts`; in-progress and finished sessions are never redirected, and no post or session data is changed. Why: one place to add migrated posts, and candidates mid-interview can finish.

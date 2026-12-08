@@ -20,6 +20,7 @@ const LegacyLibraryInterviewRedirect = () => {
   return <Navigate to={`/library/sessions/${id}`} replace />;
 };
 import { queryClient } from "@/lib/queryClient";
+import { MigratedProjectGate } from "@/components/MigratedProjectGate";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -122,11 +123,11 @@ const App = () => (
             <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
 
             {/* Session candidat — routes actuelles */}
-            <Route path="/session/:slug" element={<InterviewLanding />} />
+            <Route path="/session/:slug" element={<MigratedProjectGate><InterviewLanding /></MigratedProjectGate>} />
             <Route path="/session/:slug/demo" element={<InterviewDemoLanding />} />
             <Route path="/session/:slug/demo/end" element={<InterviewDemoEnd />} />
-            <Route path="/session/:slug/test/:token" element={<InterviewDeviceTest />} />
-            <Route path="/session/:slug/start/:token" element={<InterviewStart />} />
+            <Route path="/session/:slug/test/:token" element={<MigratedProjectGate><InterviewDeviceTest /></MigratedProjectGate>} />
+            <Route path="/session/:slug/start/:token" element={<MigratedProjectGate><InterviewStart /></MigratedProjectGate>} />
             <Route path="/session/:slug/complete/:token" element={<InterviewComplete />} />
             <Route path="/session/:slug/complete" element={<InterviewComplete />} />
             <Route path="/session/cancelled" element={<InterviewCancelled />} />
